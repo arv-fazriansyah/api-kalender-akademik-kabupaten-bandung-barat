@@ -3,38 +3,7 @@
     "halaman": "https://disdikkbb.org/",
     "api": "https://disdikkbb.org/wp-json/wp/v2/posts?search=kalender%20pendidikan&per_page=10"
   },
-  "diambil_pada": "2026-12-11T16:00:14Z",
-  "jumlah": 5,
-  "postingan": [
-    {
-      "slug": "2026-2027",
-      "judul": "Disdik KBB Terbitkan Kalender Pendidikan Tahun Pelajaran 2026/2027",
-      "file": "data/2026-2027.json",
-      "pembaruan_terakhir": "2026-07-05T11:07:59"
-    },
-    {
-      "slug": "2026-2027",
-      "judul": "Jawa Barat Tetapkan Pedoman dan Kalender Pendidikan Tahun Ajaran 2026/2027",
-      "file": "data/2026-2027.json",
-      "pembaruan_terakhir": "2026-06-24T22:07:54"
-    },
-    {
-      "slug": "2025-2026",
-      "judul": "Mendikdasmen Terbitkan SE Libur Nataru 2025/2026: Fokus pada Keamanan Murid dan Aktivitas Keluarga",
-      "file": "data/2025-2026.json",
-      "pembaruan_terakhir": "2025-11-29T06:00:16"
-    },
-    {
-      "slug": "2025-2026",
-      "judul": "Kalender Pendidikan Tahun Pelajaran 2025/2026",
-      "file": "data/2025-2026.json",
-      "pembaruan_terakhir": "2025-07-26T07:10:55"
-    },
-    {
-      "slug": "2024-2025",
-      "judul": "KALENDER PENDIDIKAN DISDIK KAB. BANDUNG BARAT TAHUN PELAJARAN 2024/2025",
-      "file": "data/2024-2025.json",
-      "pembaruan_terakhir": "2024-08-08T06:39:09"
-    }
-  ]
+  "diambil_pada": "2026-12-12T15:17:46Z",
+  "jumlah": 0,
+  "postingan": []
 }
