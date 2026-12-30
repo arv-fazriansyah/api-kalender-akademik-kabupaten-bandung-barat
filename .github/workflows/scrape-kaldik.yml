@@ -1,9 +1,9 @@
-name: Scrape Kalender Pendidikan KBB
+name: Scrape & Update Kalender Akademik KBB
 
 on:
   schedule:
-    - cron: '0 1 * * *' # Berjalan setiap hari pukul 01.00 WIB (18.00 UTC)
-  workflow_dispatch: # Bisa dijalankan manual dari tab Actions
+    - cron: '0 18 * * 0' # Setiap hari Minggu pukul 18.00 UTC (Senin 01.00 WIB)
+  workflow_dispatch: # Tombol Manual Trigger di tab Actions GitHub
 
 jobs:
   scrape:
@@ -14,19 +14,15 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
-          python-version: '3.10'
+          node-version: '20'
 
-      - name: Install Dependencies
+      - name: Run Auto-Scraper Script
         run: |
-          python -m pip install --upgrade pip
-          pip install requests
-
-      - name: Run Scraper Script
-        run: |
-          python script/scrape-kaldik-kbb.py
+          npm ci --no-audit --no-fund
+          node script/scrape.js
 
       - name: Commit and Push if changes exist
         run: |
